@@ -1,0 +1,9 @@
+# 运行依赖(版本固定, 保证可复现构建)
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+SQLAlchemy==2.0.36
+pydantic==2.10.3
+pydantic-settings==2.6.1
+alembic==1.14.0
+psycopg2-binary==2.9.10
+openai==1.58.1

@@ -1,0 +1,19 @@
+# 密钥与本地配置(禁止提交)
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# 其他
+.DS_Store
